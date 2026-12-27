@@ -26,7 +26,7 @@ for (const model of process.argv.slice(2)) {
   if (model !== 'rules') await runOffice({ messages: [{ role: 'user', content: 'Say ok.' }], format: { type: 'object', properties: { ok: { type: 'boolean' } } }, options: { num_predict: 10, num_ctx: 6144 } }, model, 120_000).catch((e) => console.error(model, 'warm-up', String(e)))
   for (const c of NOTES) {
     n++; const t = Date.now(); let d = rules(c.text)
-    if (model !== 'rules') try { const out = await runOffice(notePack(c.text), model, 90_000); ms += Date.now() - t; const g = ground(JSON.parse(out), c.text); valid++; const got = new Set([...g.facts.map((f) => f.field), ...g.questions.map((x) => `q:${x.topic}`)]); d = finishNote(out, c.text, model, 0) } catch (e) { ms += Date.now() - t; miss.push(`#${n} ${String(e).slice(0, 60)}`) }
+    if (model !== 'rules') try { const out = await runOffice(notePack(c.text), model, 90_000); ms += Date.now() - t; ground(JSON.parse(out), c.text); valid++; d = finishNote(out, c.text, model, 0) } catch (e) { ms += Date.now() - t; miss.push(`#${n} ${String(e).slice(0, 60)}`) }
     const got = new Set([...d.facts.map((f) => f.field), ...d.questions.map((x) => `q:${x.topic}`), ...(d.promise ? ['promise'] : [])])
     const exp = c.want.map((w) => w.replace(/\|q$/, '')); want += exp.length
     for (const w of exp) w.split('|').some((x) => got.has(x)) ? hit++ : miss.push(`#${n} ${w}`)
