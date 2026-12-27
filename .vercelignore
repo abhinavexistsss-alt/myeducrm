@@ -1,0 +1,15 @@
+tests
+docs
+.data
+.env
+.env.local
+*.log
+scripts/shots.ts
+.accounts
+.connector
+.impeccable
+.vercel
+test-results
+.git
+.env*
+!.env.example
