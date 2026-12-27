@@ -1,0 +1,12 @@
+┌─────────┬─────────────────────────────────────────────────────────────┬────────┬──────┬─────────┐
+│ (index) │ job                                                         │ clicks │ keys │ seconds │
+├─────────┼─────────────────────────────────────────────────────────────┼────────┼──────┼─────────┤
+│ 0       │ 'Answer a question that has an approved answer'             │ 2      │ 0    │ 0.3     │
+│ 1       │ 'Record a finished call: summary, details, next follow-up'  │ 2      │ 0    │ 0.4     │
+│ 2       │ 'Record a call from a short typed note'                     │ 3      │ 68   │ 0.6     │
+│ 3       │ 'Record a call nobody answered and plan the next try'       │ 1      │ 0    │ 0.2     │
+│ 4       │ 'Add a walk-in who asks a question'                         │ 2      │ 72   │ 0.8     │
+│ 5       │ 'Plan check-ins for every student stuck at one step'        │ 5      │ 0    │ 0.4     │
+│ 6       │ 'Answer a counsellor’s call for help by moving the student' │ 2      │ 0    │ 0.2     │
+└─────────┴─────────────────────────────────────────────────────────────┴────────┴──────┴─────────┘
+Words to read before taking over Riya Sharma. Next step: 17. Brief: 77. Whole conversation: 198.

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" font-family="Geist, Helvetica, Arial, sans-serif" font-size="14">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#15171c"/></marker><filter id="s" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2a3140" flood-opacity=".10"/></filter></defs>
+<rect width="1280" height="760" fill="#e4e6ea"/><text x="32" y="48" font-size="25" font-weight="600" fill="#15171c">EduCRM architecture</text>
+<rect x="32" y="80" width="256" height="262" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="50" y="110" font-size="16" font-weight="600" fill="#15171c">Office device</text>
+<text x="50" y="134" fill="#565b66">Counsellor, Team Lead, manager</text>
+<text x="50" y="155" fill="#565b66">Private key made in the browser.</text>
+<text x="50" y="176" fill="#565b66">It cannot be exported.</text>
+<text x="50" y="197" fill="#565b66">Signs every request.</text>
+<text x="50" y="218" fill="#565b66"></text>
+<text x="50" y="239" fill="#565b66">Speech to text runs here (Whisper).</text>
+<text x="50" y="260" fill="#565b66">Audio never leaves the device.</text>
+<text x="50" y="281" fill="#565b66">One person, one account, one role.</text>
+<rect x="32" y="372" width="256" height="296" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="50" y="402" font-size="16" font-weight="600" fill="#15171c">Students and families</text>
+<text x="50" y="426" fill="#565b66">Web chat: live</text>
+<text x="50" y="447" fill="#565b66">Walk-in: live</text>
+<text x="50" y="468" fill="#565b66">WhatsApp, email, calls, SMS,</text>
+<text x="50" y="489" fill="#565b66">video: built, waiting for the</text>
+<text x="50" y="510" fill="#565b66">institution’s own accounts</text>
+<text x="50" y="531" fill="#565b66"></text>
+<text x="50" y="552" fill="#565b66">No sign-in. One timeline,</text>
+<text x="50" y="573" fill="#565b66">whichever channel they use.</text>
+<rect x="352" y="80" width="564" height="588" rx="26" fill="#f3f4f6" filter="url(#s)"/><text x="374" y="112" font-size="18" font-weight="600" fill="#15171c">One server program</text>
+<rect x="374" y="128" width="520" height="74" rx="18" fill="#0e1014" filter="url(#s)"/>
+<text x="392" y="158" font-size="16" font-weight="600" fill="#ffffff">Four checks before any student data</text>
+<text x="392" y="182" fill="#d5d8de">1 Device signature    2 Office network    3 Session    4 Role</text>
+<rect x="374" y="218" width="252" height="140" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="392" y="248" font-size="16" font-weight="600" fill="#15171c">Next step and brief</text>
+<text x="392" y="272" fill="#565b66">Plain rules choose who is next,</text>
+<text x="392" y="293" fill="#565b66">why, and the words to send.</text>
+<text x="392" y="314" fill="#565b66">Facts lead to their source.</text>
+<rect x="642" y="218" width="252" height="140" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="660" y="248" font-size="16" font-weight="600" fill="#15171c">Communication broker</text>
+<text x="660" y="272" fill="#565b66">The only code that opens a</text>
+<text x="660" y="293" fill="#565b66">number. It dials and forgets.</text>
+<text x="660" y="314" fill="#565b66">No screen shows a full number.</text>
+<rect x="642" y="374" width="252" height="120" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="660" y="404" font-size="16" font-weight="600" fill="#15171c">Automations</text>
+<text x="660" y="428" fill="#565b66">16 rules a manager can read.</text>
+<text x="660" y="449" fill="#565b66">Each leaves a line saying</text>
+<text x="660" y="470" fill="#565b66">what it did.</text>
+<rect x="374" y="374" width="252" height="120" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="392" y="404" font-size="16" font-weight="600" fill="#15171c">Channel gateway</text>
+<text x="392" y="428" fill="#565b66">Checks the signature, finds</text>
+<text x="392" y="449" fill="#565b66">the student, hides contacts</text>
+<text x="392" y="470" fill="#565b66">in the text.</text>
+<rect x="374" y="510" width="520" height="136" rx="18" fill="#c9f7cf" filter="url(#s)"/>
+<text x="392" y="540" font-size="16" font-weight="600" fill="#0c3d1c">Copilot boundary</text>
+<text x="392" y="564" fill="#1b5a2e">Gets one record this person may already open, without contacts.</text>
+<text x="392" y="585" fill="#1b5a2e">No tools, no database, no address to call.</text>
+<text x="392" y="606" fill="#1b5a2e">Each claim must quote its source. Wrong figures are dropped.</text>
+<text x="392" y="627" fill="#1b5a2e">A person approves before anything is saved.</text>
+<rect x="980" y="80" width="268" height="366" rx="18" fill="#ffffff" filter="url(#s)"/>
+<text x="998" y="110" font-size="16" font-weight="600" fill="#15171c">Postgres</text>
+<text x="998" y="134" fill="#565b66">Row-level security decides</text>
+<text x="998" y="155" fill="#565b66">who sees whom.</text>
+<text x="998" y="176" fill="#565b66"></text>
+<text x="998" y="197" fill="#565b66">Contacts: sealed with AES-256.</text>
+<text x="998" y="218" fill="#565b66">The staff role cannot read them.</text>
+<text x="998" y="239" fill="#565b66"></text>
+<text x="998" y="260" fill="#565b66">Access record: chained seals,</text>
+<text x="998" y="281" fill="#565b66">written with every read.</text>
+<text x="998" y="302" fill="#565b66">The app cannot change it.</text>
+<text x="998" y="323" fill="#565b66"></text>
+<text x="998" y="344" fill="#565b66">Three roles with separate rights:</text>
+<text x="998" y="365" fill="#565b66">staff, gateway, system.</text>
+<rect x="980" y="510" width="268" height="136" rx="18" fill="#ffd9bd" filter="url(#s)"/>
+<text x="998" y="540" font-size="16" font-weight="600" fill="#5a2300">Ollama, in the office</text>
+<text x="998" y="564" fill="#7a3a10">Qwen 3.5 4B recommended</text>
+<text x="998" y="585" fill="#7a3a10">A connector calls the server,</text>
+<text x="998" y="606" fill="#7a3a10">so no port is opened.</text>
+<text x="998" y="627" fill="#7a3a10">No outside AI service.</text>
+<path d="M288 165H370" stroke="#15171c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M288 434H370" stroke="#15171c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M894 288H976" stroke="#15171c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M894 434H976" stroke="#15171c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M976 578H894" stroke="#15171c" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<text x="374" y="706" fill="#565b66">When the AI computer is off, fixed rules carry on, and the screen says that they are not AI.</text>
+</svg>
