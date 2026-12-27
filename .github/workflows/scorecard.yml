@@ -1,0 +1,16 @@
+name: Scorecard
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: "41 4 * * 1" }]
+permissions: read-all
+jobs:
+  scorecard:
+    runs-on: ubuntu-latest
+    permissions: { contents: read, security-events: write }
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ossf/scorecard-action@56eaeac26fc540dfface1f07f79b9426f1956b4d # v2.6.0
+        with: { results_file: scorecard.sarif, results_format: sarif, publish_results: false }
+      - uses: github/codeql-action/upload-sarif@faf3e3d1797bc5b1e86869552ce4a683cbc8d678 # v4.39.7
+        with: { sarif_file: scorecard.sarif }
